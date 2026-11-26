@@ -244,4 +244,14 @@ params:
       locations: ["黄石公园"]
       color: "green"
       year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_5990.JPG"
+      subject: documentary
+      locations: []
+      color: "yellow"
+      year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6014.JPG"
+      subject: documentary
+      locations: []
+      color: "orange"
+      year: "2026"
 ---
