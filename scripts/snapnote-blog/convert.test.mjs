@@ -44,6 +44,21 @@ test(`custom summary and labels work in either order: ${header.split('\n')[0]}`,
   assert.equal(front.summary,'自定义摘要');assert.deepEqual(front.tags,['AI','随笔']);
   assert.ok(!body.includes('自定义摘要'));assert.ok(!body.includes('labels:'));assert.ok(body.includes('<p>第一段</p>'));
 });
+test('SnapNote paragraph IDs do not turn metadata into body text or publish drafts',()=>{
+  const r=record();
+  r.note.content=['标题','draft: false','labels: research','summary: 指定摘要','','正文']
+    .flatMap((text,i)=>[{insert:text},{insert:'\n',attributes:{'x-block-id':String(i)}}]);
+  const options={draft:false,skipDrafts:true};
+  const [meta,body]=convertArticle(r,options).source.split(/\n\n(.*)/s);
+  const front=JSON.parse(meta);
+  assert.equal(front.summary,'指定摘要');
+  assert.deepEqual(front.tags,['research']);
+  assert.equal(body.trim(),'<p>正文</p>');
+  r.note.content[2].insert='draft: true';
+  assert.equal(convertArticle(r,options),null);
+  r.note.content[3].attributes.blockquote=true;
+  assert.match(convertArticle(r,options).source,/<blockquote><p>draft: true<\/p><\/blockquote>/);
+});
 test('empty summary falls back; summary in normal body is not consumed',()=>{
   const r=record();r.note.content.splice(2,0,{insert:'summary: \n'});r.note.content.push({insert:'summary: 正文文字\n'});
   const a=convertArticle(r),front=JSON.parse(a.source.split('\n\n')[0]);

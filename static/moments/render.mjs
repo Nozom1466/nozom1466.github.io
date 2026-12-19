@@ -12,7 +12,8 @@ export function parseLines(content) {
   const lines = []; let parts = [];
   for (const op of ops) {
     if (!op || !('insert' in op)) continue;
-    const attrs = op.attributes || {};
+    // SnapNote's paragraph ID is bookkeeping, not rich-text formatting.
+    const {'x-block-id': blockId, ...attrs} = op.attributes || {};
     if (typeof op.insert !== 'string') { parts.push({embed:op.insert,attrs}); continue; }
     const chunks = op.insert.split('\n');
     chunks.forEach((text, i) => {
