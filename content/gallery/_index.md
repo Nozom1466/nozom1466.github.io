@@ -254,4 +254,39 @@ params:
       locations: []
       color: "orange"
       year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6429.jpg"
+      subject: architecture
+      locations: ["悉尼"]
+      color: "black"
+      year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6430.jpg"
+      subject: experimental
+      locations: ["悉尼"]
+      color: "blue"
+      year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6481.jpg"
+      subject: animal
+      locations: ["悉尼"]
+      color: "black"
+      year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6558.jpg"
+      subject: documentary
+      locations: ["悉尼"]
+      color: "yellow"
+      year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6585.jpg"
+      subject: documentary
+      locations: ["悉尼"]
+      color: "white"
+      year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6593.jpg"
+      subject: architecture
+      locations: ["悉尼"]
+      color: "blue"
+      year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6834.jpg"
+      subject: documentary
+      locations: ["香港"]
+      color: "yellow"
+      year: "2026"
 ---

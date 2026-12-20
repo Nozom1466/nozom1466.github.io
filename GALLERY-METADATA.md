@@ -95,3 +95,15 @@ DSC_9275 2.jpg 为已有瀑布照片的新导出版本（1365×2048），拍摄�
 - IMG_6014.JPG：红金色晚霞、人物与摩托车，documentary / orange，3920×2240，2,100,545 字节，拍摄时间 17:00:19。
 
 通过 PicGo 上传。HTTP 请求等待超时后，上传仍继续完成；逐张下载 COS 文件并与本地文件比较 SHA-256，确认完全一致，未再次压缩。继续跳过 DSC_9275 2.jpg 和此前已核对的重复文件。本地 Hugo 构建、50 张照片的 Gallery 筛选测试及导航测试通过。
+
+## 2026-12-20 新增
+
+从 OneDrive 的 Blog Inbox/Gallery 添加 7 张照片，共 57 张。按用户确认，前六张为悉尼，水边作画一张为香港。拍摄日期取 EXIF / XMP。通过 PicGo 上传，逐张下载 COS 文件并核对 SHA-256，均与 OneDrive 原图一致。展廊不添加标题或说明。
+
+- IMG_6429.jpg：悉尼歌剧院夜景，12 月 8 日，architecture / black。
+- IMG_6430.jpg：港湾灯光与渡轮，12 月 8 日，experimental / blue。
+- IMG_6481.jpg：黑白海鸥，12 月 8 日，animal / black。
+- IMG_6558.jpg：栏杆旁的人与光影，12 月 9 日，documentary / yellow。
+- IMG_6585.jpg：堆叠的纸张与推车，12 月 10 日，documentary / white。
+- IMG_6593.jpg：玻璃幕墙与天空，12 月 10 日，architecture / blue。
+- IMG_6834.jpg：香港水边作画的人，12 月 14 日，documentary / yellow。
