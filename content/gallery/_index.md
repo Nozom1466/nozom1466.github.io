@@ -299,4 +299,9 @@ params:
       locations: ["宇治"]
       color: "black"
       year: "2025"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/DSC_7611.jpg"
+      subject: landscape
+      locations: []
+      color: "blue"
+      year: ""
 ---
