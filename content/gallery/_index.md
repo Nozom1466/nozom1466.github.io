@@ -289,4 +289,14 @@ params:
       locations: ["香港"]
       color: "yellow"
       year: "2026"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6700-2.jpg"
+      subject: documentary
+      locations: []
+      color: "orange"
+      year: "2025"
+    - url: "https://myblog-1316371247.cos.ap-shanghai.myqcloud.com/myblog/IMG_6747.JPG"
+      subject: still-life
+      locations: []
+      color: "black"
+      year: "2025"
 ---
