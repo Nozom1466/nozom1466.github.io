@@ -110,7 +110,7 @@ DSC_9275 2.jpg 为已有瀑布照片的新导出版本（1365×2048），拍摄�
 
 ## 2026-12-21 新增
 
-从 OneDrive 的 Blog Inbox/Gallery 添加 2 张照片，共 59 张。两张的 EXIF 与 XMP 拍摄日期均为 2025-01-26，地点待确认。通过 PicGo 上传后逐张下载 COS 文件，SHA-256 与 OneDrive 原图一致。不添加标题或说明。
+从 OneDrive 的 Blog Inbox/Gallery 添加 2 张照片，共 59 张。两张的 EXIF 与 XMP 拍摄日期均为 2025-01-26，用户确认均拍于宇治。通过 PicGo 上传后逐张下载 COS 文件，SHA-256 与 OneDrive 原图一致。不添加标题或说明。
 
 - IMG_6700-2.jpg：夕阳下的街道和行人，documentary / orange，3774×3774。与 IMG_6700.JPG 拍摄时间和画面相同，选用较新的高清调色版，2048×2048 版本保留在 OneDrive，不重复上传。
 - IMG_6747.JPG：窗台上的铃和小摆件，still-life / black，2048×1363。
